@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">XENON</string>
+    <string name="choose_folder">اختيار مجلد</string>
+    <string name="refresh">تحديث</string>
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_movies">أفلام</string>
+    <string name="tab_series">مسلسلات</string>
+    <string name="play">▶  تشغيل</string>
+    <string name="episodes">الحلقات</string>
+    <string name="empty">ما لقيت أفلام أو مسلسلات.\n\nرتّب الفلاشة هيك:\nMovies  ←  ملفات الأفلام (وصورة الفيلم بنفس اسمه)\nSeries  ←  مجلد لكل مسلسل فيه الحلقات و poster.jpg\n\nبعدها اضغط «تحديث»</string>
+    <string name="need_permission">لازم تعطي صلاحية الوصول للفيديوهات</string>
+    <string name="play_error">تعذّر تشغيل هذا الفيديو</string>
+</resources>
